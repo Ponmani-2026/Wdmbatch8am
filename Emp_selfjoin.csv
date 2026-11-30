@@ -1,0 +1,11 @@
+EmpID,EmpName,Department,Salary,ManagerID
+101,Arun,HR,30000,105
+102,Bala,IT,40000,106
+103,Priya,IT,35000,106
+104,Kumar,Sales,28000,107
+105,Ravi,HR,60000,NULL
+106,Divya,IT,75000,NULL
+107,Suresh,Sales,65000,NULL
+108,Meena,HR,32000,105
+109,Karthik,IT,38000,106
+110,Anu,Sales,30000,107
