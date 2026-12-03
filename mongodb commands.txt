@@ -1,0 +1,77 @@
+// to create database
+use databasename
+--------------------------------------------------------------------------------------
+// to create collection
+db.createCollection('collectionname')
+--------------------------------------------------------------------------------------
+//to insert a document
+db.collectionname.insertOne({name:'Anu',course:'DataScience',Marks:78,city:'Bangalore'})
+-----------------------------------------------------------------------------------------
+//to insert many document
+db.collectionname.insertMany({name:'Anu',course:'DataScience',Marks:78,city:'Bangalore'},{name:'Siva',course:'AI',Marks:82,city:'Chennai'})
+// to view the document
+db.collectionname.find()
+-------------------------------------------------------------------------------------------
+// to delete a document
+db.sales.deleteOne({name:"Colorbox"})
+------------------------------------------------------------------------------------------
+//to delete a collection
+db.collection_name.drop()
+--------------------------------------------------------------------------------------------
+// to delete a database
+db.dropDatabase()
+-------------------------------------------------------------------------------------------
+//to list the documents with price less than 150
+db.sales.find({Price:{$lt:150}})
+//to list the documents with price greater than 150
+db.sales.find({Price:{$gt:150}})
+//to list the documents with price greater than equal to 150
+db.sales.find({Price:{$gte:150}})
+//to list the documents with price less than equal to 150
+db.sales.find({Price:{$lte:150}})
+//to list the documents with price equal to 150
+db.sales.find({Price:{$eq:150}})
+//to list the documents with price not equal 150
+db.sales.find({Price:{$ne:150}})
+// to group the documents based on the field "item" and add its respective "Quantity" value
+db.sales.aggregate([{$group:{_id:"$item",TotalQty:{$sum:"$Quantity"}}}])
+-------------------------------------------------------------------------
+// to group the documents based on the field "item" and calculate its 
+average price value
+db.sales.aggregate([{$group:{_id:"$item",AveragePrice:{$avg:"$Price"}}}])
+-------------------------------------------------------------------------
+/ to group the documents based on the field "item" and it gives the count of that particular item.
+db.sales.aggregate([{$group:{_id:"$item",Count:{$count:{}}}}])
+-------------------------------------------------------------------------
+//to update value of one document
+db.sales.updateOne({item:"Pen"},{$set:{Price:500}})
+-------------------------------------------------------------------------
+//to update value of more than one document
+db.sales.updateMany({item:"Pencil"},{$set:{Price:1000}})
+--------------------------------------------------------------------------
+// upsert -->is a combination of update & insert, if there is a matching count
+it will modify the value, if no matching field it will add a new document with
+the specified value
+db.sales.updateOne({item:"Colorbox"},{$set:{Price:425}},{upsert:true})
+-------------------------------------------------------------------------
+// to sort the "Price" field in ascending order
+db.sales.find().sort({Price:1})
+----------------------------------------------------------------------------
+// to sort the item field in descending order
+db.sales.find().sort({item:-1})
+-----------------------------------------------------------------------------
+// to update the document using object id
+db.sales.updateOne({_id:ObjectId('6ac87a6e3439652d567d5ae3')},{$set:{Price:500}})
+-----------------------------------------------------------------------------
+// to delete  database, it will the delete the currently using database
+db.dropDatabase()
+-----------------------------------------------------------------------------
+// to delete one document
+db.sales.deleteOne({name:"Colorbox"})
+
+
+database:salesdb
+collection name:sales
+documents: {salesid: 101, product: "Laptop", category: "Electronics", 
+            region: "Chennai", quantity: 2, price: 50000},
+add 10 documents.
