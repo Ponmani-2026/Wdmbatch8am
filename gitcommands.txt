@@ -1,0 +1,112 @@
+// to check the version of git bash
+git --version
+// to configure user mail id and user name
+git config --global user.email "ponmani.m@skillfloor.in"
+git config --global user.name "Ponmani"
+// change directory
+cd d
+// create a folder
+mkdir practice
+//to initialize the main branch
+git init -b main
+// to create a text file
+echo "line1-first statement">>content.txt
+ls
+cat content.txt
+git status
+git add content.txt
+git commit -m "committed the file"
+git status
+git log
+git branch
+create an account in git hub
+create a repository
+create a file , do updation and check it.
+in the git bash
+git remote
+git remote add origin <paste the url of the create repository>
+git remote
+
+git checkout -b subbranch
+cat content.txt
+echo "This is the statement in the file created in sub branch">>filebranch.txt
+git add .
+git commit -m "Committed the message"
+git checkout main
+ls
+cat <try reading the file created in subbranch>
+git merge subbranch
+ls
+cat <try reading the file created in sub branch>
+
+*****************************************************************
+/*Git colab*/ 
+ Copy and paste the maintainer's url in new tab in chrome
+ create a fork
+ copy your git hub url
+ open git bash
+ pwd <to check the path directory in which we are working>
+ git clone https://github.com/Ponmani-2026/colab1.git
+ cd colab1
+ git checkout -b <create new branch>
+ ls <check availability of file>
+<Open the file out of the git bash and do the modifications>
+<Save the file, do not change the name of the file>
+<Come back to git bash>
+ git add .
+ git commit -m "Committed the file"
+ git status
+ git checkout main
+ git remote <check the remote name>
+ git push <remote name> <branch name>
+<Open your Git hub account page>
+<Click on Compare and Pull Request><Create a pull request>
+<Pull request will be sent to the maintainer>
+<The Maintainer should Merge the file in their git hub>
+***********************************************************************
+<To update in the main branch in git bash>
+ git remote add maintainer  https://github.com/ponmani23-m/colab1.git
+ git pull maintainer main
+
+
+
+
+while pushing main, if error comes use the following command
+git pull origin main --rebase
+git pull origin main --allow -unrelated -histories
+**********************************************************
+create branch3
+create a text file with the name "filenew.txt"
+switchback to main branch
+Try accessing "filenew.txt"
+Merge the branch3 with the main branch
+Try accessing "filenew.txt"
+******************************
+To update our main branch in git bash
+git bash main branch
+ls
+git remote add maintainer <copy & paste the maintainer url>
+git remote
+git pull maintainer main
+ls
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
